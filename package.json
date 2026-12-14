@@ -25,6 +25,6 @@
     "prettier": "^3.10.2",
     "typescript": "~7.0.2",
     "vite": "^8.4.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
